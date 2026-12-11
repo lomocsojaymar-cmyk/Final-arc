@@ -1,6 +1,8 @@
 # Lost & Found landing page
 
-A responsive landing page introducing the campus Lost & Found system. The demo buttons open the video directly on YouTube.
+A responsive landing page introducing the campus Lost & Found system. The design includes two phone mockups showing the login and user dashboard, a mobile preview switcher, direct YouTube demo links, and Android download buttons opening the supplied Google Drive folder.
+
+The phone interfaces are illustrative recreations based on the app source, with an example account. They are not live sign-in forms. The app is distributed through Google Drive; no app-store listing is implied.
 
 ## Preview
 
@@ -16,8 +18,9 @@ Then visit `http://localhost:8080`.
 
 - `index.html`: page content and YouTube links
 - `styles.css`: desktop, tablet, and mobile styles
-- `app.js`: accessible mobile navigation
+- `app.js`: accessible mobile navigation and phone-preview switching
 - `icon.svg`: site icon
+- `assets/`: app logo and Google sign-in mark from the mobile app
 
 No dependency installation or build step is required. The page can be hosted by any static website provider. Google Fonts requires an internet connection; system fonts are used as a fallback.
 

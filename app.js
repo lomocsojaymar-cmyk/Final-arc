@@ -2,7 +2,7 @@ const header = document.getElementById('site-header');
 const menuToggle = document.getElementById('menu-toggle');
 const menuLabel = document.getElementById('menu-label');
 const nav = document.getElementById('main-nav');
-const mobileLayout = window.matchMedia('(max-width: 900px)');
+const mobileLayout = window.matchMedia('(max-width: 700px)');
 
 header.classList.add('enhanced');
 menuToggle.hidden = false;
@@ -45,3 +45,35 @@ mobileLayout.addEventListener('change', () => {
   if (mobileLayout.matches && nav.contains(document.activeElement)) menuToggle.focus();
   setMenu(false);
 });
+
+const phoneStage = document.querySelector('.phone-stage');
+const screenSwitch = document.querySelector('.screen-switch');
+const screenButtons = Array.from(screenSwitch.querySelectorAll('button'));
+const previews = Array.from(document.querySelectorAll('.phone-figure'));
+let selectedScreen = 'login';
+
+phoneStage.classList.add('enhanced');
+screenSwitch.hidden = false;
+
+function updatePreview() {
+  screenButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.screen === selectedScreen)));
+  previews.forEach(preview => {
+    const active = preview.id === `${selectedScreen}-preview`;
+    preview.classList.toggle('is-active', active);
+    if (mobileLayout.matches && !active) preview.setAttribute('aria-hidden', 'true');
+    else preview.removeAttribute('aria-hidden');
+  });
+}
+
+screenButtons.forEach(button => button.addEventListener('click', () => {
+  selectedScreen = button.dataset.screen;
+  updatePreview();
+}));
+mobileLayout.addEventListener('change', () => {
+  if (!mobileLayout.matches && screenSwitch.contains(document.activeElement)) {
+    phoneStage.setAttribute('tabindex', '-1');
+    phoneStage.focus({preventScroll: true});
+  }
+  updatePreview();
+});
+updatePreview();
