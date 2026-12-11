@@ -1,0 +1,24 @@
+# Local source references and Sites publishing workspaces
+/lost-and-found-reference/
+/video-spotlight/
+/video-spotlight-publish-checkout/
+/video-spotlight-share-removal/
+/video-spotlight-repository-readme.txt
+/verify-landing.cjs
+
+# Generated deployment bundles and local tool state
+*.tar.gz
+/.openai/
+/.codex/
+/.agents/
+/.aws/
+
+# Dependencies, secrets, and editor state
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
