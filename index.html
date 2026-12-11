@@ -32,7 +32,7 @@
     <header class="header" id="site-header">
       <a class="brand" href="#" aria-label="Lost and Found home"><img src="assets/app-logo.png" alt="" width="44" height="44"><span>LOST <span class="brand-and">&</span> FOUND</span></a>
       <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden><span id="menu-label">Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-      <nav id="main-nav" aria-label="Main navigation"><a href="#about">About the app</a><a href="#screens">App preview</a><a href="https://www.youtube.com/watch?v=6R86y-ZSj0Q" target="_blank" rel="noopener noreferrer">Watch demo</a></nav>
+      <nav id="main-nav" aria-label="Main navigation"><a href="#about">About the app</a><a href="#screens">App preview</a><a href="#watch">Watch demo</a></nav>
       <a class="button button-outline header-download" href="https://drive.google.com/drive/folders/1PCSxKl0DIBq5qgh3bM3-kHOsuBIbDZZM?usp=sharing" target="_blank" rel="noopener noreferrer">Download app <svg aria-hidden="true"><use href="#i-download"/></svg></a>
     </header>
     <main id="main" tabindex="-1">
@@ -41,7 +41,7 @@
         <div class="hero-panel" aria-hidden="true"><svg viewBox="0 0 1200 400" preserveAspectRatio="none"><path d="M-80 310C140 500 430 80 330 100S190 480 700 230 1120 50 1300 130"/></svg></div>
         <div class="hero-details">
           <p class="hero-description">A misplaced item shouldn’t mean a dead end. Report what’s lost, share what you’ve found, and let your campus help bring it back.</p>
-          <div class="hero-actions"><a class="button button-dark" href="https://drive.google.com/drive/folders/1PCSxKl0DIBq5qgh3bM3-kHOsuBIbDZZM?usp=sharing" target="_blank" rel="noopener noreferrer">Get the app <svg aria-hidden="true"><use href="#i-download"/></svg></a><a class="demo-link" href="https://www.youtube.com/watch?v=6R86y-ZSj0Q" target="_blank" rel="noopener noreferrer"><span class="play-icon" aria-hidden="true"></span> Watch demo</a></div>
+          <div class="hero-actions"><a class="button button-dark" href="https://drive.google.com/drive/folders/1PCSxKl0DIBq5qgh3bM3-kHOsuBIbDZZM?usp=sharing" target="_blank" rel="noopener noreferrer">Get the app <svg aria-hidden="true"><use href="#i-download"/></svg></a><a class="demo-link" href="#watch"><span class="play-icon" aria-hidden="true"></span> Watch demo</a></div>
           <div class="download-row"><p>Your campus companion.<br><strong>Ready for Android.</strong></p><a class="android-download" aria-label="Download the Android app from Google Drive, opens in a new tab" href="https://drive.google.com/drive/folders/1PCSxKl0DIBq5qgh3bM3-kHOsuBIbDZZM?usp=sharing" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-android"/></svg></a><span class="download-source">APK download<br>via Google Drive</span></div>
         </div>
         <div class="phone-stage" id="screens" aria-label="App interface previews">
@@ -72,13 +72,32 @@
           </div><p class="preview-note">Interface previews · Example account</p>
         </div>
       </section>
+      <section class="video-section" id="watch" aria-labelledby="watch-title" tabindex="-1">
+        <div class="video-heading">
+          <div><p class="eyebrow">THE APP IN ACTION</p><h2 id="watch-title">See how it <em>comes together.</em></h2></div>
+          <p>Watch the full Lost &amp; Found walkthrough right here.</p>
+        </div>
+        <div class="video-player">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/6R86y-ZSj0Q?playsinline=1&amp;rel=0"
+            title="Lost &amp; Found mobile app video demonstration"
+            width="1280"
+            height="720"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="video-help"><span>Press play to watch. Full-screen viewing is available.</span><a href="https://www.youtube.com/watch?v=6R86y-ZSj0Q" target="_blank" rel="noopener noreferrer">Open on YouTube <span class="play-icon" aria-hidden="true"></span></a></div>
+      </section>
       <section class="about-section" id="about" aria-labelledby="about-title">
         <div class="about-intro"><p class="eyebrow">A SMALL ACTION. A WAY BACK.</p><h2 id="about-title">Good things<br>find their <em>way home.</em></h2><p>From your first report to the next step with the campus office, Lost &amp; Found keeps the process in one place.</p></div>
         <div class="features"><article><span class="feature-icon"><svg aria-hidden="true"><use href="#i-search"/></svg></span><h3>Report it.</h3><p>Add a photo and useful details about a lost or found item.</p></article><article><span class="feature-icon"><svg aria-hidden="true"><use href="#i-check"/></svg></span><h3>Find a connection.</h3><p>Explore potential matches based on item images and descriptions.</p></article><article><span class="feature-icon"><svg aria-hidden="true"><use href="#i-heart"/></svg></span><h3>Bring it back.</h3><p>Stay informed and coordinate with the campus office on the next steps.</p></article></div>
       </section>
       <section class="download-section" id="download" aria-labelledby="download-title"><div><p class="eyebrow">TAKE A LITTLE PEACE OF MIND WITH YOU.</p><h2 id="download-title">Your campus, <em>in your pocket.</em></h2><p>Open the Google Drive folder, choose the APK, and install the app on your Android phone.</p></div><div class="download-cta"><a class="store-button" href="https://drive.google.com/drive/folders/1PCSxKl0DIBq5qgh3bM3-kHOsuBIbDZZM?usp=sharing" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-android"/></svg><span><small>DOWNLOAD FOR</small><strong>Android</strong></span><svg class="store-download" aria-hidden="true"><use href="#i-download"/></svg></a><span>Google Drive · Opens in a new tab</span></div></section>
     </main>
-    <footer class="footer"><a class="brand" href="#"><img src="assets/app-logo.png" alt="" width="36" height="36"><span>LOST <span class="brand-and">&</span> FOUND</span></a><p>A little care. A way back.</p><a href="https://www.youtube.com/watch?v=6R86y-ZSj0Q" target="_blank" rel="noopener noreferrer">Watch the demo <span class="play-icon" aria-hidden="true"></span></a></footer>
+    <footer class="footer"><a class="brand" href="#"><img src="assets/app-logo.png" alt="" width="36" height="36"><span>LOST <span class="brand-and">&</span> FOUND</span></a><p>A little care. A way back.</p><a href="#watch">Watch the demo <span class="play-icon" aria-hidden="true"></span></a></footer>
   </div>
 </body>
 </html>
