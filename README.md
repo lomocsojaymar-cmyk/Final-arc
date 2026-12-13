@@ -21,6 +21,9 @@ Then visit `http://localhost:8080`.
 - `app.js`: accessible mobile navigation and phone-preview switching
 - `icon.svg`: site icon
 - `assets/`: app logo and Google sign-in mark from the mobile app
+- `LANDING-PAGE-CHECKLIST.md`: requirement-by-requirement status and outstanding evidence
+
+The page also includes requirements, version information, installation steps, troubleshooting, and footer resource links. The checklist deliberately leaves actual screenshots, final APK compatibility, team/institution/support details, live browser checks, and anonymous public access unverified until evidence is supplied.
 
 No dependency installation or build step is required. The page can be hosted by any static website provider. Google Fonts requires an internet connection; system fonts are used as a fallback.
 

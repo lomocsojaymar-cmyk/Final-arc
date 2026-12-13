@@ -347,6 +347,28 @@ a:focus-visible,button:focus-visible{outline:3px solid #6951a7;outline-offset:5p
   .video-help { flex-direction: column; align-items: stretch; gap: .75rem; }
   .video-help a { font-size: 1rem; }
 }
+.info-section { padding: 3rem 3.5rem; border-top: 1px solid var(--line); }
+.info-section h2 { margin: 0 0 1.75rem; font: 650 clamp(1.875rem,3.4vw,2.75rem)/1.2 Manrope,Arial,sans-serif; letter-spacing: -.05em; }
+.info-section h2 em { font-family: Georgia,serif; font-weight: 400; color: #796584; }
+.requirements-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.5rem 2rem; margin: 0; }
+.requirements-grid dt { font-weight: 650; margin-bottom: .5rem; }
+.requirements-grid dd { margin: 0; color: var(--muted); line-height: 1.75; }
+.installation-section { background: #f5f1fa; }
+.install-steps { margin: 0; padding-left: 1.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 3rem; }
+.install-steps li { padding-left: .5rem; }
+.install-steps p { margin: .5rem 0 0; color: var(--muted); line-height: 1.75; }
+.guide-heading { display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap; gap: 1rem; }
+.guide-heading > div { max-width: 40rem; }
+.help-topics { margin-top: 1rem; }
+.help-topics details { border-bottom: 1px solid #d9cedf; padding: .5rem 0; }
+.help-topics summary { cursor: pointer; min-height: 48px; padding: .75rem 0; font-weight: 600; }
+.help-topics summary:focus-visible { outline: 3px solid #6951a7; outline-offset: 4px; }
+.help-topics p { max-width: 65rem; color: var(--muted); margin: 0 0 1rem; line-height: 1.8; }
+.footer { flex-wrap: wrap; }
+.footer nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+.footer nav a { display: inline-flex; min-height: 48px; align-items: center; font-size: .875rem; text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width:950px) { .requirements-grid { grid-template-columns: 1fr 1fr; } .info-section { padding: 2.5rem 2rem; } .footer > p { display: block; } }
+@media (max-width:700px) { .info-section { padding: 2rem 1.5rem; } .requirements-grid,.install-steps { grid-template-columns: minmax(0,1fr); } .guide-heading .button { width: 100%; } .footer nav { justify-content: center; } }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
 *,*::before,*::after{transition:none!important}
 }
