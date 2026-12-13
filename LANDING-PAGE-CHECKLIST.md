@@ -42,7 +42,7 @@ Reviewed 13 December 2026. Scope: landing page only. Checked means implemented i
 - [x] Step-by-step installation and first-use instructions.
 
 ## 9. User manual and documentation
-- [ ] Downloadable PDF manual. On-page installation and troubleshooting are available; PDF generation/rendering dependencies could not be installed in this session. Supply an approved PDF or finish generation and visual verification.
+- [x] Downloadable two-page PDF user guide, generated from source/release notes and visually checked.
 - [x] On-page installation and troubleshooting guide.
 - [ ] Team review of the guide against the final distributed APK.
 
